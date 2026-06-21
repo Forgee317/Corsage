@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Corsage Orders</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>🌸 Custom Corsage Orders</h1>
+    <p>Prom & Ball Corsages Made From Your Reference 💐</p>
+
+    <form id="orderForm">
+
+      <input type="text" id="name" placeholder="Your Name" required>
+
+      <input type="text" id="school" placeholder="School / Org" required>
+
+      <input type="text" id="event" placeholder="Event (Prom, Ball, etc.)" required>
+
+      <select id="budget" required>
+        <option value="">Select Package</option>
+        <option value="1000">Standard - ₱1,000</option>
+        <option value="1500">Premium - ₱1,500</option>
+      </select>
+
+      <textarea id="notes" placeholder="Describe your design..." required></textarea>
+
+      <label>Upload Reference Image:</label>
+      <input type="file" id="image" accept="image/*">
+
+      <p id="priceDisplay"></p>
+
+      <button type="submit">Submit Order</button>
+    </form>
+
+    <p id="msg"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
